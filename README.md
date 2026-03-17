@@ -32,3 +32,10 @@ Thanks for taking the time to start contributing!
 ## License
 
 This project is licensed under [Apache-2.0](./LICENSE).
+
+
+## Contributors
+
+- Thanks to all contributors!
+
+Last updated: 2026-03-17
